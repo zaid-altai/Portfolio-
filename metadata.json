@@ -1,0 +1,6 @@
+{
+  "name": "زيد حازم الطائي — معرض أعمال",
+  "description": "معرض أعمال تحريري للمطور زيد حازم الطائي، متخصص في تطوير الواجهات الأمامية وتطبيقات الموبايل باستخدام React.js و React Native.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

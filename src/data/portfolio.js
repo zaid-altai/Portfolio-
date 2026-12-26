@@ -26,9 +26,9 @@ export const PROFILE = {
   contact: {
     // يمكنك استبدال البريد والروابط بحساباتك المباشرة
     email: "zaidhazzem@gmail.com",
-    github: "https://github.com/zaidaltai",
-    linkedin: "https://linkedin.com/in/zaidaltai",
-    instagram: "https://instagram.com/zaidaltai",
+    github: "https://github.com/zaid-altai",
+    facebook: "https://www.facebook.com/zaid.altai.150912",
+    instagram: "https://www.instagram.com/zaidaltai5/",
   },
 };
 

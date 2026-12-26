@@ -6,7 +6,7 @@ import {
   Copy,
   Github,
   Instagram,
-  Linkedin,
+  Facebook,
   Mail,
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolio.js';
@@ -40,10 +40,10 @@ export function ContactSection() {
       icon: Github,
     },
     {
-      name: 'LinkedIn',
-      label: 'الملف المهني',
-      href: PROFILE.contact.linkedin,
-      icon: Linkedin,
+      name: 'facebook',
+      label: 'التواصل الاجتماعي',
+      href: PROFILE.contact.facebook,
+      icon: Facebook,
     },
     {
       name: 'Instagram',

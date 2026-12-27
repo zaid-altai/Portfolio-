@@ -43,7 +43,11 @@ export function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const handleLinkClick = () => setMenuOpen(false);
+  const handleLinkClick = () => {
+    setTimeout(() => {
+      setMenuOpen(false);
+}, 600);
+  }
 
   return (
     <motion.header
